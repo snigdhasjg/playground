@@ -1,0 +1,4 @@
+.aocd_config
+.venv
+.ruff_cache
+__pycache__

@@ -2,7 +2,7 @@ import logging
 import textwrap
 import os
 
-from day9 import (
+from day10 import (
     LOG_LEVEL,
     DAY,
     DEVELOPMENT_PHASE,
@@ -49,7 +49,7 @@ def main():
 
     if PART_1_ENABLE:
         run_part1(data)
-    print('--------------')
+        print('--------------')
     if PART_2_ENABLE:
         run_part2(data)
 
