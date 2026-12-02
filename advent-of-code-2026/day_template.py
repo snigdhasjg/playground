@@ -19,10 +19,7 @@ def part1(raw_input: str):
 
 
 def part2_example():
-    return """\
-        multi
-        line
-        input"""
+    return part1_example()
 
 
 def part2(raw_input: str):

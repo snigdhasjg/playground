@@ -52,4 +52,4 @@ def main(day: int):
 
 
 if __name__ == '__main__':
-    main(1)
+    main(2)

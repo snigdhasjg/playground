@@ -47,28 +47,7 @@ def part1(raw_input: str):
 
 
 def part2_example():
-    return """\
-        57
-        57
-        55
-        57
-        76
-        78
-        57
-        45
-        43
-        78
-        43
-        76
-        43
-        78
-        57
-        45
-        57
-        76
-        43
-        43
-        76"""
+    return part1_example()
 
 
 def part2(raw_input: str):
